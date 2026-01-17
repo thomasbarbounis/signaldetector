@@ -1,1 +1,8 @@
+numpy==1.26.4
+pandas==2.2.1
+yfinance
+ta
+scikit-learn
+xgboost
+plotly
 streamlit
